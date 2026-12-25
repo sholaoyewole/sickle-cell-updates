@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24",
-  "headline": "Ghana's health ministry recorded no payments for sickle cell screening in 2024",
+  "updated": "2026-12-25",
+  "headline": "US company proposes trial to fix the sickle cell gene inside the body",
   "items": [
     {
       "n": 1,
@@ -281,6 +281,66 @@
       "c": "Patient story",
       "s": "The Chicago Crusader",
       "u": "https://chicagocrusader.com/international-feature-film-documents-sickle-cell-struggle/"
+    },
+    {
+      "n": 29,
+      "d": "2026-12-25",
+      "h": "US company proposes trial to fix the sickle cell gene inside the body",
+      "p": "🧬 *Gene editing without removing cells?*\nScience magazine reported on 24 December that a US company is moving towards a trial that would repair the sickle cell mutation directly inside patients. Today's gene therapies edit stem cells in a lab and need chemotherapy first. An in-the-body approach could be cheaper and simpler. The trial is only proposed so far, so there are no patient results.",
+      "r": "USA",
+      "c": "Gene therapy",
+      "s": "Science",
+      "u": "https://www.science.org/content/article/u-s-company-moves-fix-sickle-cell-disease-mutations-directly-patients"
+    },
+    {
+      "n": 30,
+      "d": "2026-12-25",
+      "h": "Brazil: 12,384 babies found with sickle cell disease in 12 years of screening",
+      "p": "👶 *Brazil counts its sickle cell births*\nA study published on 23 December looked at 27.2 million newborns screened in Brazil from 2014 to 2025. It found 12,384 babies with sickle cell disease, about 1,032 a year, and 736,620 with the trait. Bahia had the highest rate, at 11.35 per 10,000. About 83.5% of babies were screened nationally, but coverage was as low as 58.2% in one state.",
+      "r": "Brazil",
+      "c": "Screening",
+      "s": "Blood Cells, Molecules & Diseases (via PubMed)",
+      "u": "https://doi.org/10.1016/j.bcmd.2026.103065"
+    },
+    {
+      "n": 31,
+      "d": "2026-12-25",
+      "h": "Ghana: 25-year-old with sickle cell needs about GH¢150,000 for a new hip and knee",
+      "p": "🦴 *When sickle cell damages the joints*\nA 25-year-old Ghanaian woman needs a new hip and knee after sickle cell cut off blood flow to the bone, 3News reported on 24 December. The hip is quoted at GH¢70,000 and the knee at GH¢67,000, with medicines and a walking aid taking the total to about GH¢150,000. She says she spent over a year in bed. Ghana has no national sickle cell register, so nobody knows how many others need this surgery.",
+      "r": "Ghana / Africa",
+      "c": "Patient story",
+      "s": "3News (Ghana)",
+      "u": "https://3news.com/news/health/sickle-cell-hip-knee-replacement-gh150000"
+    },
+    {
+      "n": 32,
+      "d": "2026-12-25",
+      "h": "Ghana: students get sickle cell results but little counselling, doctor says",
+      "p": "🎓 *Tested, but not told what it means*\nSchools and universities across Ghana test students for sickle cell, but genetic counselling rarely follows, says Dr Yvonne Brew, who heads the sickle cell unit at Ridge Hospital in Accra. A result like AS often just goes into the student's report. She wants young people to know their genotype, and what it means, by their teens. About 2 in every 100 babies in Ghana are born with the disease.",
+      "r": "Ghana / Africa",
+      "c": "Diagnosis & testing",
+      "s": "3News (Ghana)",
+      "u": "https://3news.com/news/health/sickle-cell-genetic-counselling-ridge-brew"
+    },
+    {
+      "n": 33,
+      "d": "2026-12-25",
+      "h": "Central African Republic: nearly 30% reportedly carry the sickle cell gene",
+      "p": "🌍 *A heavy burden in Central Africa*\nNearly 30% of people in the Central African Republic carry the sickle cell gene, according to figures from a treatment centre in Bangui reported on 23 December. The centre has cared for more than 8,000 people since 2018. Treatment is meant to be free in public facilities, but shortages push families to private pharmacies. Free screening is mostly limited to the capital, and some patients face witchcraft accusations.",
+      "r": "Central African Republic / Africa",
+      "c": "Access & policy",
+      "s": "AFREEQUE; Corbeau News Centrafrique",
+      "u": "https://afreeque.com/en/news/sickle-cell-disease-gene-carried-by-30-of-central-africans"
+    },
+    {
+      "n": 34,
+      "d": "2026-12-25",
+      "h": "Michigan boy with sickle cell gives Christmas gifts to children in hospital",
+      "p": "🎁 *Giving back at Christmas*\nAn 11-year-old boy from Saginaw, Michigan, spent more than 50 days in hospital with sickle cell last winter. This year he and his mother planned to hand out Christmas cards with $50 inside to about 10 children and families at Covenant Children's Hospital on Christmas Day. The money came from popcorn sales by their nonprofit, Faith over Sickle.",
+      "r": "USA",
+      "c": "Patient story",
+      "s": "ABC12 (WJRT)",
+      "u": "https://www.abc12.com/news/local/i-know-how-it-feels-saginaw-boy-turns-sickle-cell-battle-into-holiday-giving/article_bd5eff49-91e7-4a57-b744-9729a6c15c53.html"
     }
   ]
 }
