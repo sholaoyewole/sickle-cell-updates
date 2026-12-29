@@ -1,0 +1,16 @@
+# News-only commits skip the deploy: the page reads news.json from GitHub.
+[build]
+  publish = "."
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)news.json'"
+
+[[redirects]]
+  from = "https://sicklecell.life/*"
+  to = "https://sicklecell.world/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.sicklecell.life/*"
+  to = "https://sicklecell.world/:splat"
+  status = 301
+  force = true

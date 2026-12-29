@@ -213,7 +213,9 @@ $("notes").addEventListener("click",async e=>{
   try{await navigator.clipboard.writeText(s.p+"\n"+s.u);b.textContent="Copied"}catch{b.textContent="Copy not allowed here"}
   setTimeout(()=>b.textContent="Copy WhatsApp post",1800);
 });
-fetch("news.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(setup).catch(()=>{$("notes").innerHTML=`<p class="empty">Stories could not load. Please refresh the page.</p>`});
+// Read the daily news from GitHub so news updates need no deploy; the deployed copy is the backup.
+const load=u=>fetch(u,{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()});
+load("https://raw.githubusercontent.com/sholaoyewole/sickle-cell-updates/main/news.json").catch(()=>load("news.json")).then(setup).catch(()=>{$("notes").innerHTML=`<p class="empty">Stories could not load. Please refresh the page.</p>`});
 }
 </script>
 
