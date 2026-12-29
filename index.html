@@ -185,7 +185,6 @@ function setup(data){
   $("topic").innerHTML=opts(["All topics",...new Set(items.map(i=>i.c))]);
   $("region").innerHTML=opts(["All regions",...new Set(items.map(i=>regionGroup(i.r)))]);
   $("stats").textContent=`${items.length} stories, ${items.filter(i=>regionGroup(i.r)==="Africa").length} from Africa`;
-  if(data.headline)$("headline").textContent=data.headline;
   if(data.updated)$("updated").textContent="Updated "+long(data.updated);
   render();
 }
